@@ -1,0 +1,7 @@
+{
+  "name": "Moor:Earn",
+  "description": "Moor:Earn - Earn dollars by scratching cards and completing daily tasks with phone, Binance, PayPal, and Mastercard withdrawals",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
